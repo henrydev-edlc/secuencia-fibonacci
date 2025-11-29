@@ -24,5 +24,6 @@ int main()
     int suma_secuencia = secuenciaFibonacci(numeros, 0, 1);
 
     cout << "La suma de esta secuencia es: " << suma_secuencia << "\n";
+    cout << "Adios :)" << "\n";
     return 0;
 }
